@@ -1,3 +1,16 @@
+#logout {
+    font-family: 'Lobster', cursive;
+
+}
+
+small a,
+small a:hover,
+small a:visited {
+    font-size: 15pt;
+    color: #ffffff;
+    text-decoration: none;
+}
+
 .page-header {
     background-color: #C25100;
     margin-top: 0;
